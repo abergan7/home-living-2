@@ -1,0 +1,11 @@
+#!/bin/sh
+
+subject=$(git stripspace --strip-comments < "$1" | sed -n '1p')
+types='build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test'
+
+if printf '%s\n' "$subject" | grep -Eq "^($types)(\([^()[:space:]]+\))?!?: [^[:space:]].*$"; then
+	exit 0
+fi
+
+printf '%s\n' 'Use a Conventional Commit subject, for example "feat(editor): add shop preview".' >&2
+exit 1
