@@ -1,0 +1,74 @@
+.hlcp-field {
+	--hlcp-error-color: #9c2828;
+	display: grid;
+	justify-items: start;
+	gap: 0.25rem;
+	margin-block: 0.875rem;
+}
+
+.hlcp-field label {
+	font-weight: 500;
+}
+
+.hlcp-field input {
+	box-sizing: border-box;
+	width: min(100%, 12rem);
+	border: 1px solid var(--wp--preset--color--theme-6, #777);
+	border-radius: 0.25rem;
+	background: transparent;
+	padding: 0.5rem 0.625rem;
+	color: inherit;
+	font: inherit;
+	font-size: max(1rem, 16px);
+}
+
+.hlcp-field input[aria-invalid="true"] {
+	border-color: var(--hlcp-error-color);
+}
+
+.hlcp-field .hlcp-error {
+	margin: 0;
+	font-size: 0.875rem;
+}
+
+.hlcp-field:has(input[aria-invalid="true"]) .hlcp-error {
+	color: var(--hlcp-error-color);
+}
+
+.hlcp-field .hlcp-error:empty {
+	display: none;
+}
+
+.hlcp-preview {
+	position: absolute;
+	z-index: 1;
+	container-type: inline-size;
+	pointer-events: none;
+}
+
+.wc-block-product-gallery-large-image > .hlcp-preview {
+	inset: 0;
+}
+
+.hlcp-dialog-previews {
+	position: relative;
+}
+
+.hlcp-dialog-previews > .hlcp-preview {
+	overflow: hidden;
+}
+
+.hlcp-preview > span {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	font-family: var(--wp--preset--font-family--crimson-pro, Georgia, serif);
+	font-size: 1.5rem;
+	font-size: clamp(1rem, 5cqi, 3rem);
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	line-height: 1;
+	text-shadow: 0 1px 1px #fff6;
+	white-space: nowrap;
+}
