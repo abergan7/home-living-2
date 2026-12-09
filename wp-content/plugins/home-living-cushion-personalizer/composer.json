@@ -1,0 +1,22 @@
+{
+	"name": "home-living/cushion-personalizer",
+	"description": "Adds optional initials and a live cushion photo preview to WooCommerce products.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=7.4"
+	},
+	"require-dev": {
+		"ext-intl": "*",
+		"ext-mbstring": "*",
+		"phpunit/phpunit": "^9.6"
+	},
+	"config": {
+		"platform": {
+			"php": "7.4.0"
+		}
+	},
+	"scripts": {
+		"test": "phpunit"
+	}
+}

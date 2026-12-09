@@ -1,0 +1,14 @@
+{
+	"name": "home-living",
+	"private": true,
+	"engines": {
+		"node": ">=20"
+	},
+	"scripts": {
+		"test": "node --test wp-content/plugins/home-living-cushion-personalizer/tests/initials-validation.test.cjs",
+		"test:php": "composer --working-dir=wp-content/plugins/home-living-cushion-personalizer test"
+	},
+	"devDependencies": {
+		"@playwright/test": "1.65.2"
+	}
+}
