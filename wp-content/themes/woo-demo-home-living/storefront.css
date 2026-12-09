@@ -1,0 +1,43 @@
+.demo-home-hero {
+	padding-block: clamp(3rem, 6vw, 6rem);
+}
+
+.demo-home-intro {
+	text-align: center;
+	margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.demo-home-intro h2 {
+	margin-block: 0.35em 0.25em;
+}
+
+.demo-home-tiles {
+	gap: clamp(1rem, 2vw, 2rem);
+}
+
+.demo-home-tile {
+	padding: clamp(1rem, 2vw, 1.5rem);
+}
+
+.demo-home-tile .wp-block-image {
+	margin: 0;
+}
+
+.demo-home-tile .wp-block-image img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: contain;
+}
+
+.demo-home-tile h3 {
+	margin-block: 1.1rem 0.25rem;
+}
+
+.demo-home-tile h3 a {
+	color: inherit;
+}
+
+.demo-home-tile p {
+	margin-block: 0;
+}

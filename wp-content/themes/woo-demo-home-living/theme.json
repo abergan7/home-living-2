@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "color": "#f0efed",
+          "name": "Base",
+          "slug": "theme-1"
+        },
+        {
+          "color": "#000000",
+          "name": "Contrast",
+          "slug": "theme-2"
+        },
+        {
+          "color": "#56543b",
+          "name": "Primary",
+          "slug": "theme-3"
+        },
+        {
+          "color": "#373330",
+          "name": "Contrast Alt",
+          "slug": "theme-4"
+        },
+        {
+          "color": "#f4eecc",
+          "name": "Base Alt",
+          "slug": "theme-5"
+        },
+        {
+          "color": "rgba(17, 17, 17, 0.2)",
+          "name": "Border",
+          "slug": "theme-6"
+        },
+        {
+          "color": "#687300",
+          "name": "Accent",
+          "slug": "theme-7"
+        }
+      ],
+      "duotone": [
+        {
+          "colors": [
+            "#000000",
+            "#f0efed"
+          ],
+          "name": "Duotone 1",
+          "slug": "duotone-1"
+        },
+        {
+          "colors": [
+            "#000000",
+            "#f4eecc"
+          ],
+          "name": "Duotone 2",
+          "slug": "duotone-2"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFace": [
+            {
+              "fontFamily": "\"Uncut Sans Variable\"",
+              "fontStyle": "normal",
+              "fontWeight": "300 700",
+              "src": [
+                "file:./assets/fonts/uncut-sans-variable/uncut-sans-variable-300-700-normal.woff2"
+              ]
+            }
+          ],
+          "fontFamily": "\"Uncut Sans Variable\"",
+          "name": "Uncut Sans Variable",
+          "slug": "uncut-sans-variable"
+        },
+        {
+          "fontFace": [
+            {
+              "fontFamily": "\"Crimson Pro\"",
+              "fontStyle": "normal",
+              "fontWeight": "200 900",
+              "src": [
+                "file:./assets/fonts/crimson-pro/crimson-pro-200-900-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Crimson Pro\"",
+              "fontStyle": "italic",
+              "fontWeight": "200 900",
+              "src": [
+                "file:./assets/fonts/crimson-pro/crimson-pro-200-900-italic.woff2"
+              ]
+            }
+          ],
+          "fontFamily": "\"Crimson Pro\"",
+          "name": "Crimson Pro",
+          "slug": "crimson-pro"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "blocks": {
+      "core/site-title": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--crimson-pro)",
+          "fontSize": "var(--wp--preset--font-size--x-large)",
+          "fontStyle": "normal",
+          "fontWeight": "600",
+          "letterSpacing": "0rem",
+          "textTransform": "none"
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--uncut-sans-variable)",
+      "fontStyle": "normal",
+      "fontWeight": "300",
+      "lineHeight": "1.7"
+    }
+  }
+}
