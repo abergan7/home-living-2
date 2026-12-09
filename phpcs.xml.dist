@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<ruleset name="Home &amp; Living">
+	<file>wp-content/plugins/home-living-cushion-personalizer</file>
+	<file>wp-content/themes/woo-demo-home-living</file>
+	<exclude-pattern>*/home-living-cushion-personalizer/vendor/*</exclude-pattern>
+	<exclude-pattern>*/home-living-cushion-personalizer/tests/*</exclude-pattern>
+	<arg name="extensions" value="php"/>
+	<rule ref="WordPress-Extra"/>
+	<rule ref="WordPress.WP.Capabilities">
+		<properties>
+			<property name="custom_capabilities" type="array">
+				<element value="manage_woocommerce"/>
+			</property>
+		</properties>
+	</rule>
+	<rule ref="WordPress.Security.EscapeOutput.ExceptionNotEscaped">
+		<exclude-pattern>*/home-living-cushion-personalizer/includes/cart-and-order.php</exclude-pattern>
+	</rule>
+</ruleset>

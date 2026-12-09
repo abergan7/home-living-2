@@ -9,14 +9,19 @@
 	"require-dev": {
 		"ext-intl": "*",
 		"ext-mbstring": "*",
-		"phpunit/phpunit": "^9.6"
+		"phpunit/phpunit": "^9.6",
+		"wp-coding-standards/wpcs": "^3.0"
 	},
 	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		},
 		"platform": {
 			"php": "7.4.0"
 		}
 	},
 	"scripts": {
+		"lint": "phpcs --standard=../../../phpcs.xml.dist",
 		"test": "phpunit"
 	}
 }
